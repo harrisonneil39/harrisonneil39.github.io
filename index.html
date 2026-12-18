@@ -200,6 +200,25 @@ h3{font-size:1.55rem;line-height:1.2}
     </article>
 
     <article class="proj">
+      <a class="shot" href="pantry-to-plate.html" aria-label="Open Pantry-to-Plate">
+        <img src="thumb-pantry-to-plate.jpg" alt="Telegram conversation with the Pantry-to-Plate bot building a week of dinners">
+      </a>
+      <div class="proj-body">
+        <p class="label">AI agent · Telegram bot · AI for Business final project</p>
+        <h3>Pantry-to-Plate</h3>
+        <p class="q">Can a bot turn a $40 grocery budget into a week of dinners without ever slipping in someone's allergen?</p>
+        <p>A Telegram bot (@pantrytoplatebot) that asks about allergies, diet and budget, then uses the Spoonacular recipe API to build seven cheap dinners, a cost per night and a shopping list. Every recipe passes two allergy checks: the API's filter, then my own code reading every ingredient against allergen groups. It refuses to plan before it knows your allergies and won't drop one once it's set. My roommate tested it on Telegram.</p>
+        <dl class="stats">
+          <div><dt>Test conversations passed</dt><dd>10 / 10</dd></div>
+          <div><dt>Allergy checks per recipe</dt><dd>2</dd></div>
+          <div><dt>Cost to run</dt><dd>$0</dd></div>
+        </dl>
+        <p class="methods"><strong>Methods:</strong> Python, Telegram Bot API, Spoonacular API, rule-based guardrails, adversarial testing, audit logging</p>
+        <a class="open" href="pantry-to-plate.html">See how it works →</a>
+      </div>
+    </article>
+
+    <article class="proj">
       <a class="shot" href="spf-outbreak.html" aria-label="Open SPF Flock Platform">
         <img src="thumb-spf-outbreak.jpg" alt="SPF Flock Platform operations overview with location status and production charts">
       </a>
